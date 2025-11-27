@@ -1,0 +1,13 @@
+# Developer tools' files
+.lite_workspace.lua
+
+# sumjs binaries and builds
+/bin
+/dist
+
+# sumjs client (minified)
+sum.js
+
+# sumjs related files
+.storage
+*.log
