@@ -1,0 +1,14 @@
+[
+  {
+    "id": "spdft",
+    "name": "SPDFT",
+    "description": "The Image Patch & Assembly Tool for patching and processing images.",
+    "version": "1.2.0",
+    "icon": "🔧",
+    "author": "Suman Biswas",
+    "downloads": 110,
+    "rating": "5",
+    "category": "eDa",
+    "releaseUrl": "https://github.com/SumanBlswas/SPDFT/releases/download/v1.0.0/spdft-builder-win_x64.exe"
+  }
+]
